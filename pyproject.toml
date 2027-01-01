@@ -33,11 +33,11 @@ dependencies = [
     "dynamax[notebooks]",
     "jupyter",
     # GitHub dependencies
-    "smile_extract @ git+https://github.com/raeedcho/smile-extraction.git",
-    "dekodec @ git+https://github.com/raeedcho/dekodec.git",
-    "lfads_torch @ git+https://github.com/raeedcho/lfads-torch.git",
-    "trialframe @ git+https://github.com/raeedcho/trialframe.git",
-    "ioc @ git+https://github.com/raeedcho/inverse-optimal-control.git",
+    "smile_extract @ git+https://github.com/raeedcho/smile-extraction.git@v0.1.0",
+    "dekodec @ git+https://github.com/raeedcho/dekodec.git@5fecf657e51dde817c3e796425f746afad770a62",
+    "lfads_torch @ git+https://github.com/raeedcho/lfads-torch.git@ab41175e6ad8150607ecaba38214c9dae3069f17",
+    "trialframe @ git+https://github.com/raeedcho/trialframe.git@v0.1.0",
+    "ioc @ git+https://github.com/raeedcho/inverse-optimal-control.git@063c3e5a09529765acad1b358087e8fd22482a78",
 ]
 
 [project.optional-dependencies]
